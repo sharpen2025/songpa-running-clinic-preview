@@ -34,6 +34,8 @@ h1{font-size:clamp(28px,4vw,44px);font-weight:700;letter-spacing:-.02em;line-hei
 .ix-foot{border-top:1px solid #E3E1DA;padding-top:24px;padding-bottom:40px;font-size:13px;color:#7A8698;line-height:1.7}
 @media (max-width:960px){.ix-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.ix-wrap{padding-left:20px;padding-right:20px}.ix-grid{grid-template-columns:1fr}.ix-head{padding-top:36px}}
+.ix-feat{grid-column:1/-1;display:grid;grid-template-columns:1.3fr 1fr}.ix-feat .ix-thumb{aspect-ratio:auto;min-height:100%}.ix-feat .ix-body{padding:32px 32px 32px;justify-content:center}.ix-feat .ix-body h2{font-size:26px}
+@media (max-width:760px){.ix-feat{grid-template-columns:1fr}.ix-feat .ix-thumb{aspect-ratio:16/10}}
 </style>
 </head>
 <body>
@@ -42,12 +44,22 @@ h1{font-size:clamp(28px,4vw,44px);font-weight:700;letter-spacing:-.02em;line-hei
     <div>
       <img class="ix-logo" src="assets/logo-horizontal-t.png" alt="달리기한의원">
       <span class="ix-kicker">메인페이지 리뉴얼 시안</span>
-      <h1>세 가지 방향으로 만든<br>새 메인페이지입니다</h1>
+      <h1>새 메인페이지 시안입니다</h1>
       <p class="ix-sub">카드를 누르면 실제 화면처럼 스크롤하며 볼 수 있습니다. PC와 모바일 모두 확인하실 수 있습니다.</p>
     </div>
     <a class="ix-cur" href="https://runkm.kr/" target="_blank" rel="noopener">현재 홈페이지 새 창으로 보기 ↗</a>
   </header>
   <main class="ix-grid">
+    <a class="ix-card ix-feat" href="e.html">
+      <div class="ix-thumb"><img src="assets/thumb-e.jpg?v=1" alt="통합안 미리보기"></div>
+      <div class="ix-body">
+        <span class="ix-badge">통합안</span>
+        <h2>B 첫 화면 + D 스크롤 진료 + A 하단</h2>
+        <p>B안의 '데이터로 진료하는 러닝 랩' 첫 화면으로 시작해, D안처럼 스크롤을 따라 통증 신호부터 다시 달리기까지 9단계 진료 과정을 보여주고, A안의 러너스 프로그램·진료 과정·의료진·시설·오시는 길로 마무리하는 완성안입니다.</p>
+        <div class="ix-tags"><span>완성안</span><span>스크롤 인터랙션</span><span>예약 동선</span></div>
+        <span class="ix-go">시안 보기 →</span>
+      </div>
+    </a>
     <a class="ix-card" href="a.html">
       <div class="ix-thumb"><img src="assets/thumb-a.jpg?v=1" alt="A안 미리보기"></div>
       <div class="ix-body">
