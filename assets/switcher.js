@@ -6,7 +6,7 @@
   '@media (max-width:760px){.mk-sw{left:50%;transform:translateX(-50%);top:auto;bottom:84px}}';
   var s=document.createElement('style');s.textContent=css;document.head.appendChild(s);
   var d=document.createElement('nav');d.className='mk-sw';d.setAttribute('aria-label','시안 전환');
-  [['index','목록'],['a','A안'],['b','B안'],['c','C안']].forEach(function(x){var a=document.createElement('a');a.href=x[0]+'.html';a.textContent=x[1];if(x[0]===cur)a.className='mk-on';d.appendChild(a);});
+  [['index','목록'],['a','A안'],['b','B안'],['d','D안']].forEach(function(x){var a=document.createElement('a');a.href=x[0]+'.html';a.textContent=x[1];if(x[0]===cur)a.className='mk-on';d.appendChild(a);});
   document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(d);});
   if(document.readyState!=='loading')document.body.appendChild(d);
 })();
