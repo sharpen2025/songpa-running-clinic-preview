@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>달리기한의원 | 메인 시안 B</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --b-bg:#0A1220; --b-bg2:#0E1828; --b-bg3:#122036; --b-navy:#1D3454;
+  --b-line:rgba(255,255,255,.09); --b-line2:rgba(255,255,255,.16);
+  --b-tx:#EEF2F7; --b-mute:#9AA8BC; --b-dim:#5F6E84;
+  --b-sage:#8CC084; --b-sage-d:#3F7A4A; --b-glow:0 0 24px rgba(140,192,132,.45);
+  --b-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --b-pad:clamp(20px,4vw,56px);
+  --b-hd:76px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--b-bg);color:var(--b-tx);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;overflow-x:hidden;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+/* grain */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.b-wrap{max-width:1320px;margin-left:auto;margin-right:auto;padding-left:var(--b-pad);padding-right:var(--b-pad)}
+.b-mono{font-family:var(--b-mono);font-weight:400;letter-spacing:.04em}
+.b-eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--b-mono);font-size:12px;letter-spacing:.14em;color:var(--b-sage);text-transform:uppercase}
+.b-eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--b-sage);box-shadow:var(--b-glow)}
+.b-eyebrow.b-ko{font-family:inherit;letter-spacing:.06em;font-size:13px;font-weight:600}
+.b-h2{font-size:clamp(30px,3.6vw,52px);line-height:1.22;font-weight:650;letter-spacing:-.025em}
+.b-h2 em{font-style:normal;color:var(--b-sage);text-shadow:0 0 30px rgba(140,192,132,.25)}
+.b-lead{color:var(--b-mute);font-size:clamp(15px,1.2vw,18px);line-height:1.75}
+.b-sec{position:relative;padding-top:clamp(84px,10vw,140px);padding-bottom:clamp(84px,10vw,140px)}
+.b-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;transition:transform .25s,background .25s,border-color .25s,color .25s;white-space:nowrap}
+.b-btn:hover{transform:translateY(-2px)}
+.b-btn-sage{background:var(--b-sage);color:#0A1220}
+.b-btn-sage:hover{background:#a3d29b;box-shadow:0 10px 40px -10px rgba(140,192,132,.6)}
+.b-btn-ghost{border:1px solid var(--b-line2);color:var(--b-tx);background:rgba(255,255,255,.03);backdrop-filter:blur(6px)}
+.b-btn-ghost:hover{border-color:var(--b-sage);color:var(--b-sage)}
+.b-btn-white{background:#fff;color:var(--b-bg)}
+.b-arrow{display:inline-block;transition:transform .25s}
+a:hover .b-arrow{transform:translateX(4px)}
+/* reveal */
+.b-rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.b-rv.is-bvis{opacity:1;transform:none}
+
+/* ===== header ===== */
+.b-hd{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--b-hd);transition:background .35s,border-color .35s,backdrop-filter .35s;border-bottom:1px solid transparent}
+.b-hd.is-scrolled{background:rgba(10,18,32,.72);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom-color:var(--b-line)}
+.b-hd-in{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.b-logo img{height:44px;width:auto}
+.b-nav{display:flex;gap:clamp(18px,2.6vw,40px);font-size:15px;font-weight:500;color:rgba(238,242,247,.82)}
+.b-nav a{position:relative;padding:6px 0}
+.b-nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--b-sage);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.b-nav a:hover{color:#fff}.b-nav a:hover::after{transform:scaleX(1)}
+.b-hd-r{display:flex;align-items:center;gap:14px}
+.b-hd-tel{font-family:var(--b-mono);font-size:13px;color:var(--b-mute)}
+.b-hd-cta{height:42px;padding:0 20px;font-size:14px}
+.b-burger{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--b-line2);position:relative}
+.b-burger span{position:absolute;left:12px;right:12px;height:1.5px;background:#fff;transition:transform .3s,opacity .3s}
+.b-burger span:nth-child(1){top:16px}.b-burger span:nth-child(2){top:20px}.b-burger span:nth-child(3){top:24px}
+.b-menu-open .b-burger span:nth-child(1){transform:translateY(4px) rotate(45deg)}
+.b-menu-open .b-burger span:nth-child(2){opacity:0}
+.b-menu-open .b-burger span:nth-child(3){transform:translateY(-4px) rotate(-45deg)}
+.b-drawer{position:fixed;inset:0;z-index:90;background:rgba(10,18,32,.97);backdrop-filter:blur(10px);padding:calc(var(--b-hd) + 24px) var(--b-pad) 40px;display:flex;flex-direction:column;gap:6px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.b-menu-open .b-drawer{opacity:1;visibility:visible}
+.b-drawer a{font-size:26px;font-weight:600;padding:12px 0;border-bottom:1px solid var(--b-line);display:flex;justify-content:space-between}
+.b-drawer a span{color:var(--b-sage)}
+.b-drawer .b-drawer-info{margin-top:auto;color:var(--b-mute);font-size:14px;line-height:1.8}
+
+/* ===== hero ===== */
+.b-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+.b-hero-bg{position:absolute;inset:0;z-index:-2}
+.b-hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;filter:brightness(.62) saturate(.55) contrast(1.08);transform:scale(1.06);animation:b-kb 18s ease-out forwards}
+@keyframes b-kb{to{transform:scale(1)}}
+.b-hero-bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(10,18,32,.75) 0%,rgba(10,18,32,.15) 22%,rgba(10,18,32,.25) 48%,rgba(10,18,32,.92) 78%,#0A1220 100%),
+  linear-gradient(90deg,rgba(10,18,32,.55),rgba(29,52,84,.15) 60%,rgba(10,18,32,.5)),
+  radial-gradient(120% 80% at 50% 30%,rgba(29,52,84,0),rgba(29,52,84,.45))}
+/* grid + scan */
+.b-hud{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.b-hud-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(140,192,132,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(140,192,132,.05) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:linear-gradient(180deg,transparent 4%,#000 25%,#000 55%,transparent 80%);mask-image:linear-gradient(180deg,transparent 4%,#000 25%,#000 55%,transparent 80%)}
+.b-scan{position:absolute;left:0;right:0;top:0;height:90px;background:linear-gradient(180deg,transparent,rgba(140,192,132,.04) 70%,rgba(140,192,132,.16) 99%,transparent);animation:b-scan 7s cubic-bezier(.45,0,.55,1) infinite;opacity:.8}
+.b-scan::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--b-sage);box-shadow:0 0 12px 1px rgba(140,192,132,.45);opacity:.4}
+@keyframes b-scan{0%{transform:translateY(-130px);opacity:0}8%{opacity:.7}45%{opacity:.7}55%,100%{transform:translateY(46vh);opacity:0}}
+.b-tag{position:absolute;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:#fff;white-space:nowrap;padding:7px 12px 7px 10px;border:1px solid rgba(140,192,132,.38);background:rgba(10,18,32,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:6px;animation:b-flick 6s ease-in-out infinite, b-drift 9s ease-in-out infinite alternate}
+.b-tag i{width:6px;height:6px;border-radius:50%;background:var(--b-sage);box-shadow:var(--b-glow);animation:b-blink 1.6s steps(2) infinite}
+.b-tag::before{content:"";position:absolute;width:44px;height:1px;background:linear-gradient(90deg,rgba(140,192,132,.7),transparent);top:50%}
+.b-tag.b-tl::before{right:100%;background:linear-gradient(270deg,rgba(140,192,132,.7),transparent)}
+.b-tag.b-tr::before{left:100%}
+.b-tag small{font-family:var(--b-mono);font-size:10px;color:var(--b-sage);letter-spacing:.1em;opacity:.85}
+.b-t1{animation-delay:-1.2s,-3s}.b-t2{animation-delay:-2.4s,-5s}.b-t3{animation-delay:-3.6s,-1s}.b-t4{animation-delay:-4.8s,-7s}.b-t5{animation-delay:-.6s,-2s}
+@keyframes b-flick{0%,100%{opacity:.95}46%{opacity:.95}48%{opacity:.25}50%{opacity:.9}52%{opacity:.4}55%{opacity:.95}}
+@keyframes b-drift{from{transform:translate(0,0)}to{transform:translate(6px,-8px)}}
+@keyframes b-blink{50%{opacity:.2}}
+.b-frame{position:absolute;border:1px solid transparent;pointer-events:none}
+.b-frame::before,.b-frame::after{content:"";position:absolute;width:18px;height:18px;border-color:rgba(140,192,132,.7);border-style:solid}
+.b-frame::before{left:-1px;top:-1px;border-width:1px 0 0 1px}
+.b-frame::after{right:-1px;bottom:-1px;border-width:0 1px 1px 0}
+.b-frame span{position:absolute;left:0;top:-22px;font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--b-sage)}
+.b-hero-in{position:relative;width:100%;padding-top:calc(var(--b-hd) + 40px);padding-bottom:clamp(28px,4vw,48px)}
+.b-hero-k{margin-bottom:22px}
+.b-hero h1{font-size:clamp(40px,6.7vw,108px);line-height:1.08;font-weight:700;letter-spacing:-.045em}
+.b-hero h1 .b-ln{display:block}
+.b-hero h1 .b-ph{display:inline-block}
+.b-hero h1 .b-q{color:var(--b-dim);font-weight:500}
+.b-hero h1 .b-gl{color:var(--b-sage);text-shadow:0 0 40px rgba(140,192,132,.45)}
+.b-hero h1 .b-wipe{display:inline-block;opacity:0;transform:translateY(40%);animation:b-up 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.b-hero h1 .b-ln:nth-child(2) .b-wipe{animation-delay:.18s}
+@keyframes b-up{to{opacity:1;transform:none}}
+.b-hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:clamp(24px,3vw,40px);flex-wrap:wrap}
+.b-hero-row p{max-width:560px;color:rgba(238,242,247,.8);font-size:clamp(15px,1.25vw,18px);line-height:1.75}
+.b-hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.b-strip{margin-top:clamp(32px,4vw,56px);border-top:1px solid var(--b-line2);display:grid;grid-template-columns:repeat(4,1fr)}
+.b-strip > *{padding:18px 20px 4px 0;font-size:14px;color:var(--b-mute);display:flex;flex-direction:column;gap:2px}
+.b-strip > * + *{padding-left:20px;border-left:1px solid var(--b-line)}
+.b-strip b{color:#fff;font-weight:600;font-size:15px}
+.b-strip .b-mono{font-family:inherit;font-size:12px;font-weight:600;color:var(--b-sage);letter-spacing:.04em}
+.b-strip a:hover b{color:var(--b-sage)}
+
+/* ===== problem ===== */
+.b-prob{background:linear-gradient(180deg,#0A1220,#0C1526)}
+.b-prob-grid{display:grid;grid-template-columns:260px 1fr;gap:40px}
+.b-prob-lines{display:flex;flex-direction:column;gap:clamp(10px,1.4vw,18px)}
+.b-pl{display:flex;align-items:baseline;gap:clamp(14px,2vw,28px);font-size:clamp(32px,5.2vw,80px);line-height:1.15;font-weight:700;letter-spacing:-.04em;color:#fff;opacity:.14;transition:opacity .2s linear}
+.b-pl .b-mono{font-size:clamp(11px,.9vw,13px);color:var(--b-sage);font-weight:400;letter-spacing:.1em;transform:translateY(-.6em)}
+.b-pl em{font-style:normal;color:var(--b-sage)}
+.b-prob-foot{margin-top:clamp(48px,6vw,88px);display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-top:32px;border-top:1px solid var(--b-line)}
+.b-prob-foot q{quotes:none;font-size:clamp(20px,1.9vw,28px);font-weight:600;line-height:1.45;letter-spacing:-.02em}
+.b-prob-foot q::before{content:"“";color:var(--b-sage)}.b-prob-foot q::after{content:"”";color:var(--b-sage)}
+.b-prob-foot cite{display:block;margin-top:10px;font-style:normal;font-size:13px;color:var(--b-dim)}
+
+/* ===== process (sticky) ===== */
+.b-proc{position:relative;height:calc(100vh + 6 * 70vh);background:#0C1526}
+.b-proc-pin{position:sticky;top:0;height:100vh;display:flex;align-items:center;padding-top:var(--b-hd)}
+.b-proc-grid{width:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
+.b-proc-head .b-h2{font-size:clamp(28px,3vw,44px)}
+.b-proc-head p{margin-top:14px;max-width:420px;font-size:15px}
+.b-steps{position:relative;margin-top:36px;list-style:none;padding-left:30px}
+.b-steps::before{content:"";position:absolute;left:5px;top:22px;bottom:22px;width:1px;background:var(--b-line2)}
+.b-steps::after{content:"";position:absolute;left:5px;top:22px;width:1px;height:calc((100% - 44px) * var(--b-p,0));background:var(--b-sage);box-shadow:0 0 10px rgba(140,192,132,.8)}
+.b-step{position:relative;display:flex;align-items:center;gap:16px;padding:9px 0;cursor:pointer;color:var(--b-dim);transition:color .35s}
+.b-step::before{content:"";position:absolute;left:-29px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--b-bg);border:1px solid var(--b-line2);transition:all .35s}
+.b-step .b-mono{font-size:12px;width:22px}
+.b-step b{font-size:clamp(17px,1.45vw,21px);font-weight:600;letter-spacing:-.02em}
+.b-step.is-done{color:var(--b-mute)}
+.b-step.is-done::before{background:var(--b-sage-d);border-color:var(--b-sage-d)}
+.b-step.is-on{color:#fff}
+.b-step.is-on .b-mono{color:var(--b-sage)}
+.b-step.is-on::before{background:var(--b-sage);border-color:var(--b-sage);box-shadow:0 0 0 5px rgba(140,192,132,.14),var(--b-glow)}
+.b-dev{position:relative;border-radius:30px;padding:12px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid var(--b-line2);box-shadow:0 40px 120px -40px rgba(0,0,0,.8),0 0 0 1px rgba(0,0,0,.4) inset}
+.b-dev-bar{display:flex;justify-content:space-between;align-items:center;padding:6px 10px 12px;font-family:var(--b-mono);font-size:11px;letter-spacing:.12em;color:var(--b-mute)}
+.b-dev-bar span:first-child{display:flex;align-items:center;gap:8px}
+.b-dev-bar span:first-child::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--b-sage);box-shadow:var(--b-glow);animation:b-blink 1.6s steps(2) infinite}
+.b-dev-bar b{color:#fff;font-weight:500}
+.b-screen{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/10;max-height:56vh;width:100%;background:#0E1828}
+.b-slide{position:absolute;inset:0;opacity:0;transform:scale(1.04);transition:opacity .7s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.b-slide.is-on{opacity:1;transform:none}
+.b-slide img{width:100%;height:100%;object-fit:cover}
+.b-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,18,32,.55));pointer-events:none}
+.b-slide.b-white{background:#fff}
+.b-slide.b-white img{object-fit:contain;padding:14px}
+.b-slide.b-white::after{display:none}
+.b-slide.b-duo{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.b-cap{position:absolute;right:14px;bottom:14px;z-index:2;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:rgba(10,18,32,.82);color:#fff;border:1px solid var(--b-line2)}
+.b-cap.b-cap-l{left:14px;right:auto;top:14px;bottom:auto}
+.b-dev-txt{position:relative;min-height:118px;padding:18px 10px 6px}
+.b-dtx{position:absolute;left:10px;right:10px;top:18px;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.b-dtx.is-on{opacity:1;transform:none}
+.b-dtx h3{font-size:22px;font-weight:650;letter-spacing:-.02em;display:flex;gap:12px;align-items:baseline}
+.b-dtx h3 .b-mono{font-size:12px;color:var(--b-sage)}
+.b-dtx p{margin-top:6px;color:var(--b-mute);font-size:15px;line-height:1.7}
+.b-proc-cards{display:none}
+
+/* ===== programs ===== */
+.b-prog-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,64px)}
+.b-prog-head .b-lead{max-width:440px}
+.b-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.b-card{position:relative;display:flex;flex-direction:column;border-radius:24px;background:linear-gradient(180deg,#111D31,#0D1727);border:1px solid var(--b-line);overflow:hidden;transition:border-color .3s,transform .4s}
+.b-card:hover{border-color:var(--b-line2);transform:translateY(-4px)}
+.b-card.is-feat{border-color:rgba(140,192,132,.6);box-shadow:0 0 0 1px rgba(140,192,132,.15),0 30px 80px -40px rgba(140,192,132,.35)}
+.b-card-img{position:relative;aspect-ratio:16/10;overflow:hidden}
+.b-card-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.75);transition:transform 1s}
+.b-card:hover .b-card-img img{transform:scale(1.05)}
+.b-card-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,32,0) 45%,#0F1A2D)}
+.b-badge{position:absolute;left:16px;top:16px;z-index:2;font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;background:rgba(10,18,32,.75);border:1px solid var(--b-line2);backdrop-filter:blur(6px)}
+.b-badge.b-badge-s{background:var(--b-sage);color:#0A1220;border-color:var(--b-sage)}
+.b-card-b{padding:6px 26px 26px;display:flex;flex-direction:column;flex:1}
+.b-card-b .b-mono{font-size:11px;color:var(--b-sage);letter-spacing:.14em}
+.b-card h3{font-size:28px;font-weight:700;letter-spacing:-.03em;margin-top:4px}
+.b-card h3 + p{margin-top:8px;color:var(--b-mute);font-size:15px}
+.b-kv{margin-top:22px;padding-top:18px;border-top:1px solid var(--b-line)}
+.b-kv dt{font-size:12px;color:var(--b-dim);font-weight:600;letter-spacing:.04em;margin-bottom:10px}
+.b-chips{display:flex;flex-wrap:wrap;gap:6px}
+.b-chips span{font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid var(--b-line2);color:#DDE5EE}
+.b-kv ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.b-kv li{font-size:14.5px;color:#D3DBE6;display:flex;gap:10px}
+.b-kv li::before{content:"";flex:none;width:5px;height:5px;margin-top:9px;border-radius:50%;background:var(--b-sage)}
+.b-card-more{margin-top:auto;padding-top:24px}
+.b-card-more a{display:flex;justify-content:space-between;align-items:center;height:50px;padding:0 20px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--b-line);font-weight:600;font-size:15px;transition:background .3s,border-color .3s}
+.b-card-more a:hover{background:rgba(140,192,132,.1);border-color:rgba(140,192,132,.5)}
+.b-card.is-feat .b-card-more a{background:var(--b-sage);color:#0A1220;border-color:var(--b-sage)}
+.b-insight{margin-top:24px;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--b-line);border-radius:18px;overflow:hidden}
+.b-insight div{padding:20px 24px;display:flex;gap:14px;align-items:center;font-size:15px;color:var(--b-mute)}
+.b-insight div + div{border-left:1px solid var(--b-line)}
+.b-insight b{color:#fff;font-weight:600}
+.b-insight .b-mono{font-size:11px;color:var(--b-sage)}
+
+/* ===== recovery tools ===== */
+.b-tools{background:#0C1526}
+.b-tool{display:grid;grid-template-columns:1.15fr 1fr;border-radius:28px;overflow:hidden;background:var(--b-bg3);border:1px solid var(--b-line);min-height:520px}
+.b-tool + .b-tool{margin-top:20px}
+.b-tool.b-rev{grid-template-columns:1fr 1.15fr}
+.b-tool.b-rev .b-tool-img{order:2}
+.b-tool-img{position:relative;overflow:hidden}
+.b-tool-img > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.b-tool-inset{position:absolute;right:20px;bottom:20px;width:34%;aspect-ratio:1;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.25);box-shadow:0 20px 50px -10px rgba(0,0,0,.6)}
+.b-tool-inset img{width:100%;height:100%;object-fit:cover}
+.b-tool-b{padding:clamp(32px,4.5vw,64px);display:flex;flex-direction:column;justify-content:center}
+.b-tool-b h3{font-size:clamp(28px,2.8vw,42px);font-weight:700;letter-spacing:-.035em;line-height:1.25;margin-top:16px}
+.b-tool-b h3 em{font-style:normal;color:var(--b-sage)}
+.b-tool-b > p{margin-top:16px;color:var(--b-mute);font-size:16px;line-height:1.75}
+.b-spec{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--b-line);border-bottom:1px solid var(--b-line)}
+.b-spec div{padding:16px 12px 16px 0;font-size:14px;color:var(--b-mute)}
+.b-spec div + div{padding-left:14px;border-left:1px solid var(--b-line)}
+.b-spec b{display:block;color:#fff;font-size:15.5px;font-weight:600;margin-bottom:2px}
+.b-tool-link{margin-top:28px;display:inline-flex;align-items:center;gap:8px;color:var(--b-sage);font-weight:600}
+
+/* ===== pain list ===== */
+.b-pain-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(36px,4vw,56px)}
+.b-rows{border-top:1px solid var(--b-line2)}
+.b-row{position:relative;display:grid;grid-template-columns:70px minmax(0,1.1fr) minmax(0,1fr) 150px;align-items:center;gap:20px;padding:26px 8px;border-bottom:1px solid var(--b-line2);transition:background .35s,padding .35s}
+.b-row::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(140,192,132,.07),rgba(140,192,132,0) 70%);opacity:0;transition:opacity .35s;pointer-events:none}
+.b-row:hover::before{opacity:1}
+.b-row .b-mono{font-size:12px;color:var(--b-dim);transition:color .3s}
+.b-row h3{font-size:clamp(24px,2.6vw,38px);font-weight:650;letter-spacing:-.03em;line-height:1.2;transition:color .3s,transform .4s}
+.b-row h3 small{font-size:.5em;font-weight:500;color:var(--b-mute);margin-left:8px;letter-spacing:0}
+.b-row p{color:var(--b-mute);font-size:15px}
+.b-row-r{display:flex;justify-content:flex-end;align-items:center;gap:14px}
+.b-thumb{width:96px;height:64px;border-radius:10px;overflow:hidden;opacity:0;transform:translateX(16px) scale(.92);transition:opacity .4s,transform .4s}
+.b-thumb img{width:100%;height:100%;object-fit:cover}
+.b-circ{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--b-line2);display:grid;place-items:center;transition:all .35s}
+.b-row:hover .b-mono{color:var(--b-sage)}
+.b-row:hover h3{transform:translateX(8px)}
+.b-row:hover .b-thumb{opacity:1;transform:none}
+.b-row:hover .b-circ{background:var(--b-sage);border-color:var(--b-sage);color:#0A1220;transform:rotate(-45deg)}
+.b-etc{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--b-dim);font-size:14px}
+.b-etc a{padding:8px 16px;border-radius:999px;border:1px solid var(--b-line2);color:#D3DBE6;transition:border-color .3s,color .3s}
+.b-etc a:hover{border-color:var(--b-sage);color:var(--b-sage)}
+
+/* ===== team ===== */
+.b-team{background:linear-gradient(180deg,#0A1220,#0D182A)}
+.b-jo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.b-race{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1}
+.b-race img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.b-race::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,32,.25) 0%,rgba(10,18,32,0) 30%,rgba(10,18,32,.2) 55%,rgba(10,18,32,.92) 100%)}
+.b-race-top{position:absolute;left:22px;top:22px;right:22px;z-index:2;display:flex;justify-content:space-between;font-family:var(--b-mono);font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.85)}
+.b-race-stat{position:absolute;left:28px;right:28px;bottom:26px;z-index:2}
+.b-race-stat .b-big{font-family:var(--b-mono);font-weight:500;font-size:clamp(48px,6vw,92px);line-height:1;letter-spacing:-.04em;color:#fff}
+.b-race-stat .b-big small{font-size:.32em;letter-spacing:.12em;color:var(--b-sage);margin-left:10px;vertical-align:super}
+.b-race-stat p{margin-top:10px;font-size:clamp(15px,1.4vw,19px);font-weight:600}
+.b-race-stat p span{color:var(--b-sage);margin:0 6px}
+.b-race-stat .b-chips{margin-top:14px}
+.b-race-stat .b-chips span{background:rgba(10,18,32,.5);backdrop-filter:blur(6px);font-size:12.5px}
+.b-jo-b h2{font-size:clamp(40px,5vw,76px);line-height:1.08;font-weight:750;letter-spacing:-.045em;margin-top:18px}
+.b-jo-b h2 em{font-style:normal;color:var(--b-sage)}
+.b-jo-name{margin-top:22px;font-size:18px;font-weight:600}
+.b-jo-name span{color:var(--b-mute);font-weight:400;font-size:15px;margin-left:8px}
+.b-jo-b blockquote{margin-top:18px;font-size:clamp(18px,1.6vw,22px);line-height:1.6;color:#DDE5EE}
+.b-cv{margin-top:26px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:1px solid var(--b-line)}
+.b-cv li{padding:11px 0;border-bottom:1px solid var(--b-line);font-size:14px;color:var(--b-mute);line-height:1.5}
+.b-kang{margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(28px,3.5vw,48px);border-radius:28px;border:1px solid var(--b-line);background:radial-gradient(80% 120% at 0% 0%,rgba(29,52,84,.55),rgba(29,52,84,0)),#0F1A2D}
+.b-kang-ph{width:clamp(140px,15vw,210px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:1px solid var(--b-line2);box-shadow:0 0 0 8px rgba(255,255,255,.03)}
+.b-kang-ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.b-kang h3{font-size:clamp(24px,2.3vw,32px);font-weight:700;letter-spacing:-.03em;line-height:1.35;margin-top:12px}
+.b-kang .b-jo-name{margin-top:12px;font-size:17px}
+.b-kang .b-cv{margin-top:0;grid-template-columns:1fr}
+.b-team-more{margin-top:28px;text-align:right}
+.b-team-more a{color:var(--b-sage);font-weight:600}
+
+/* ===== slogan band ===== */
+.b-slogan{position:relative;padding-top:clamp(24px,4vw,60px);padding-bottom:clamp(80px,9vw,130px);overflow:hidden;isolation:isolate}
+.b-slogan-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.b-slogan h2{font-size:clamp(34px,4.4vw,66px);line-height:1.25;font-weight:700;letter-spacing:-.04em}
+.b-slogan h2 em{font-style:normal;color:var(--b-sage)}
+.b-slogan p{margin-top:20px}
+.b-slogan-ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.b-slogan-ph figure{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/4}
+.b-slogan-ph figure:nth-child(2){margin-top:48px}
+.b-slogan-ph img{width:100%;height:100%;object-fit:cover}
+.b-slogan-ph figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(10,18,32,.75);border:1px solid var(--b-line2)}
+
+/* ===== journal ===== */
+.b-jr-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.b-jr{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.b-jr a{display:block}
+.b-jr figure{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--b-bg3)}
+.b-jr img{width:100%;height:100%;object-fit:cover;filter:saturate(.8);transition:transform .8s}
+.b-jr a:hover img{transform:scale(1.05)}
+.b-jr .b-mono{display:block;margin-top:14px;font-size:11px;color:var(--b-dim)}
+.b-jr h3{margin-top:6px;font-size:16px;font-weight:600;line-height:1.5;letter-spacing:-.01em}
+.b-jr a:hover h3{color:var(--b-sage)}
+
+/* ===== reserve ===== */
+.b-rsv{padding-bottom:clamp(60px,7vw,100px)}
+.b-rsv-box{position:relative;border-radius:36px;overflow:hidden;border:1px solid var(--b-line2);background:
+  radial-gradient(60% 90% at 100% 0%,rgba(140,192,132,.16),rgba(140,192,132,0) 60%),
+  radial-gradient(70% 100% at 0% 100%,rgba(29,52,84,.9),rgba(29,52,84,0) 70%),#0F1B2F;padding:clamp(36px,5vw,80px)}
+.b-rsv-box h2{font-size:clamp(36px,5.4vw,84px);line-height:1.1;font-weight:750;letter-spacing:-.045em}
+.b-rsv-box h2 em{font-style:normal;color:var(--b-sage);text-shadow:0 0 40px rgba(140,192,132,.4)}
+.b-rsv-grid{margin-top:clamp(36px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}
+.b-hours{width:100%;border-collapse:collapse}
+.b-hours th,.b-hours td{text-align:left;padding:16px 0;border-bottom:1px solid var(--b-line2);font-size:16px}
+.b-hours th{font-weight:600;width:110px}
+.b-hours td{font-family:var(--b-mono);font-size:16px;color:#fff}
+.b-hours td span{font-family:"Pretendard Variable",Pretendard,sans-serif;font-size:13px;margin-left:10px;padding:3px 9px;border-radius:999px;background:rgba(140,192,132,.14);color:var(--b-sage);font-weight:600}
+.b-hours tr.b-off td{color:var(--b-dim)}
+.b-note{margin-top:14px;font-size:14px;color:var(--b-mute)}
+.b-rsv-acts{display:flex;flex-direction:column;gap:10px}
+.b-rsv-acts .b-btn{height:62px;justify-content:space-between;padding:0 26px;font-size:17px}
+.b-btn-line{border:1px solid var(--b-line2);background:rgba(255,255,255,.03)}
+.b-btn-line:hover{border-color:var(--b-sage)}
+.b-btn-line .b-mono{font-size:15px;color:var(--b-sage)}
+.b-loc{margin-top:18px;padding-top:18px;border-top:1px solid var(--b-line2);font-size:15px;color:var(--b-mute);line-height:1.75}
+.b-loc b{color:#fff;font-weight:600}
+.b-loc a{color:var(--b-sage);font-weight:600}
+
+/* ===== footer ===== */
+.b-ft{border-top:1px solid var(--b-line);padding-top:56px;padding-bottom:56px;background:#080F1B}
+.b-ft-grid{display:grid;grid-template-columns:auto 1fr auto;gap:48px;align-items:start}
+.b-ft-grid img{height:56px;width:auto}
+.b-ft dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px;font-size:14px;color:var(--b-mute)}
+.b-ft dl div{display:flex;gap:12px}
+.b-ft dt{color:var(--b-dim);flex:none;width:72px}
+.b-ft dd a:hover{color:var(--b-sage)}
+.b-ft-links{display:flex;flex-direction:column;gap:8px;font-size:14px;text-align:right}
+.b-ft-links a:hover{color:var(--b-sage)}
+.b-ft-copy{margin-top:40px;font-size:12px;color:var(--b-dim);font-family:var(--b-mono)}
+
+/* mobile bar */
+.b-mbar{display:none}
+
+/* ===== responsive ===== */
+@media (max-width:1100px){
+  .b-nav{display:none}.b-burger{display:block}.b-hd-tel{display:none}
+  .b-cards{grid-template-columns:1fr 1fr}
+  .b-card:last-child{grid-column:1 / -1}
+  .b-card:last-child .b-card-img{aspect-ratio:21/9}
+  .b-row{grid-template-columns:56px minmax(0,1fr) minmax(0,1fr) 60px}
+  .b-thumb{display:none}
+  .b-jr{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  :root{--b-hd:64px}
+  .b-logo img{height:38px}
+  .b-hd-cta{display:none}
+  .b-strip{grid-template-columns:1fr 1fr}
+  .b-strip > *:nth-child(3){padding-left:0;border-left:0}
+  .b-strip > *:nth-child(n+3){border-top:1px solid var(--b-line);padding-top:14px;margin-top:12px}
+  .b-prob-grid{grid-template-columns:1fr;gap:20px}
+  .b-prob-foot{grid-template-columns:1fr}
+  /* sticky → card stack */
+  .b-proc{height:auto;padding-top:96px;padding-bottom:96px}
+  .b-proc-pin{position:static;height:auto;padding-top:0;display:block}
+  .b-proc-grid{display:block}
+  .b-steps,.b-dev{display:none}
+  .b-proc-cards{display:flex;flex-direction:column;gap:16px;margin-top:36px}
+  .b-pc{border-radius:22px;overflow:hidden;background:#111D31;border:1px solid var(--b-line)}
+  .b-pc figure{position:relative;aspect-ratio:16/10;overflow:hidden}
+  .b-pc figure img{width:100%;height:100%;object-fit:cover}
+  .b-pc figure.b-white{background:#fff}.b-pc figure.b-white img{object-fit:contain;padding:10px}
+  .b-pc figure.b-duo{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+  .b-pc-b{padding:18px 20px 22px}
+  .b-pc-b .b-mono{font-size:11px;color:var(--b-sage);letter-spacing:.14em}
+  .b-pc-b h3{font-size:21px;font-weight:650;margin-top:2px}
+  .b-pc-b p{margin-top:6px;font-size:15px;color:var(--b-mute)}
+  .b-tool,.b-tool.b-rev{grid-template-columns:1fr;min-height:0}
+  .b-tool.b-rev .b-tool-img{order:0}
+  .b-tool-img{aspect-ratio:4/3}
+  .b-pain-head{grid-template-columns:1fr;gap:16px}
+  .b-jo{grid-template-columns:1fr}
+  .b-kang{grid-template-columns:auto 1fr}
+  .b-kang .b-cv{grid-column:1 / -1}
+  .b-slogan-grid{grid-template-columns:1fr}
+  .b-rsv-grid{grid-template-columns:1fr}
+  .b-insight{grid-template-columns:1fr}
+  .b-insight div + div{border-left:0;border-top:1px solid var(--b-line)}
+  .b-ft-grid{grid-template-columns:1fr;gap:28px}
+  .b-ft-links{text-align:left;flex-direction:row;flex-wrap:wrap;gap:8px 20px}
+  .b-mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:95;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,18,32,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--b-line)}
+  .b-mbar a{height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:650;font-size:15.5px}
+  .b-mbar a:first-child{border:1px solid var(--b-line2)}
+  .b-mbar a:last-child{background:var(--b-sage);color:#0A1220}
+  .b-ft{padding-bottom:120px}
+}
+@media (max-width:640px){
+  .b-hero-bg img{object-position:46% 40%}
+  .b-hero{min-height:max(800px,100svh)}
+  .b-frame,.b-t4,.b-t5{display:none}
+  .b-t1{left:7%!important;top:12%!important}
+  .b-t2{left:auto!important;right:6%;top:16.5%!important}
+  .b-t3{left:18%!important;top:21%!important}
+  .b-tag.b-t2::before{left:auto;right:100%;background:linear-gradient(270deg,rgba(140,192,132,.7),transparent)}
+  .b-hero h1{font-size:clamp(44px,12.4vw,54px);line-height:1.12}
+  .b-hero h1 .b-ph{display:block}
+  .b-hero-k{margin-bottom:16px}
+  .b-drawer{padding-bottom:110px}
+  .b-tag{font-size:12px;padding:6px 10px 6px 9px}
+  .b-tag::before{width:20px}
+  .b-hero-btns{width:100%}
+  .b-hero-btns .b-btn{flex:1;padding:0 14px;height:52px;font-size:15px}
+  .b-strip > *{padding-right:10px}
+  .b-strip > * + *{padding-left:12px}
+  .b-strip b{font-size:14px}
+  .b-pl{font-size:clamp(28px,8.4vw,40px);flex-direction:column;gap:4px}
+  .b-pl .b-mono{transform:none}
+  .b-cards{grid-template-columns:1fr}
+  .b-card:last-child .b-card-img{aspect-ratio:16/10}
+  .b-card h3{font-size:25px}
+  .b-spec{grid-template-columns:1fr}
+  .b-spec div + div{padding-left:0;border-left:0;border-top:1px solid var(--b-line)}
+  .b-tool-inset{width:38%;right:12px;bottom:12px}
+  .b-row{grid-template-columns:36px minmax(0,1fr) 40px;gap:12px;padding:20px 4px}
+  .b-row p{grid-column:2 / 3;grid-row:2;font-size:14px;margin-top:-4px}
+  .b-row-r{grid-column:3;grid-row:1 / span 2}
+  .b-row h3{font-size:24px}
+  .b-row h3 small{display:block;margin-left:0;margin-top:2px}
+  .b-circ{width:38px;height:38px}
+  .b-cv{grid-template-columns:1fr}
+  .b-kang{grid-template-columns:1fr;text-align:left}
+  .b-kang-ph{width:140px}
+  .b-race-stat{left:18px;right:18px;bottom:18px}
+  .b-race-top{left:16px;top:16px;right:16px}
+  .b-jr{grid-template-columns:1fr 1fr;gap:14px}
+  .b-jr h3{font-size:14px}
+  .b-slogan-ph figure:nth-child(2){margin-top:28px}
+  .b-rsv-box{border-radius:26px;padding:32px 20px}
+  .b-hours th{width:76px}
+  .b-hours td{font-size:14.5px}
+  .b-hours td span{display:inline-block;margin-left:0;margin-top:6px}
+  .b-rsv-acts .b-btn{height:58px;font-size:16px;padding:0 20px}
+  .b-ft dl{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .b-rv{opacity:1;transform:none}
+  .b-hero h1 .b-wipe{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="b-hd" id="b-hd">
+  <div class="b-wrap b-hd-in">
+    <a class="b-logo" href="#" aria-label="달리기한의원 홈"><img src="assets/logo-white.png" alt="달리기한의원" width="52" height="44"></a>
+    <nav class="b-nav" aria-label="주요 메뉴">
+      <a href="https://runkm.kr/19">병원 소개</a>
+      <a href="#b-programs">러너스 프로그램</a>
+      <a href="#b-pain">통증 치료</a>
+      <a href="#b-team">의료진</a>
+      <a href="#b-reserve">예약·오시는 길</a>
+    </nav>
+    <div class="b-hd-r">
+      <a class="b-hd-tel" href="tel:024191020">02-419-1020</a>
+      <a class="b-btn b-btn-white b-hd-cta" href="https://map.naver.com/p/entry/place/1886839575" target="_blank" rel="noopener">분석 예약</a>
+      <button class="b-burger" id="b-burger" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="b-drawer" id="b-drawer">
+  <a href="https://runkm.kr/19">병원 소개 <span>→</span></a>
+  <a href="#b-programs">러너스 프로그램 <span>→</span></a>
+  <a href="#b-pain">통증 치료 <span>→</span></a>
+  <a href="#b-team">의료진 <span>→</span></a>
+  <a href="#b-reserve">예약·오시는 길 <span>→</span></a>
+  <div class="b-drawer-info">평일 10:00–20:00 (야간진료) · 토 10:00–15:00 · 일 휴진<br>몽촌토성역 3번 출구 15m · 02-419-1020</div>
+</div>
+
+<main>
+<!-- 1. Hero -->
+<section class="b-hero">
+  <div class="b-hero-bg"><img src="assets/lab-treadmill.jpg" alt="러닝분석실에서 트레드밀 위 러너의 움직임을 분석하는 원장"></div>
+  <div class="b-hud" aria-hidden="true">
+    <div class="b-hud-grid"></div>
+    <div class="b-scan"></div>
+    <div class="b-frame" style="left:47%;top:21%;width:16%;height:30%"><span>● 분석 중</span></div>
+    <div class="b-tag b-tr b-t1" style="left:24%;top:23%"><i></i>착지 충격</div>
+    <div class="b-tag b-tl b-t2" style="left:67%;top:27%"><i></i>좌우 비대칭</div>
+    <div class="b-tag b-tr b-t3" style="left:31%;top:34%"><i></i>접지 시간</div>
+    <div class="b-tag b-tl b-t4" style="left:68%;top:39%"><i></i>반응 속도 <small>RSI</small></div>
+    <div class="b-tag b-tl b-t5" style="left:75%;top:15%"><i></i>점프 높이</div>
+  </div>
+  <div class="b-wrap b-hero-in">
+    <div class="b-hero-k"><span class="b-eyebrow b-ko">달리는 한의사의 러닝 랩 · 송파 몽촌토성역</span></div>
+    <h1>
+      <span class="b-ln"><span class="b-wipe"><span class="b-ph"><span class="b-q">‘</span>감<span class="b-q">’</span>에 의존하던</span> <span class="b-ph">치료에,</span></span></span>
+      <span class="b-ln"><span class="b-wipe"><span class="b-ph"><span class="b-q">‘</span><span class="b-gl">데이터</span><span class="b-q">’</span>라는</span> <span class="b-ph">날개를.</span></span></span>
+    </h1>
+    <div class="b-hero-row">
+      <p>러닝통증·재활·목·허리, 달리는 한의사가 진료합니다.<br>움직임을 측정하고, 통증의 원인을 찾고, 다시 달릴 수 있게 설계합니다.</p>
+      <div class="b-hero-btns">
+        <a class="b-btn b-btn-sage" href="https://map.naver.com/p/entry/place/1886839575" target="_blank" rel="noopener">분석 예약하기 <span class="b-arrow">→</span></a>
+        <a class="b-btn b-btn-ghost" href="#b-programs">프로그램 보기</a>
+      </div>
+    </div>
+    <div class="b-strip">
+      <div><span class="b-mono">평일</span><b>10:00–20:00 야간진료</b></div>
+      <div><span class="b-mono">토요일</span><b>10:00–15:00</b></div>
+      <a href="https://runkm.kr/23"><span class="b-mono">오시는 길</span><b>몽촌토성역 3번 출구 15m</b></a>
+      <a href="tel:024191020"><span class="b-mono">전화 예약</span><b>02-419-1020</b></a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Problem -->
+<section class="b-sec b-prob">
+  <div class="b-wrap">
+    <div class="b-prob-grid">
+      <div><span class="b-eyebrow b-ko">이런 러너라면</span></div>
+      <div class="b-prob-lines" id="b-plines">
+        <div class="b-pl"><span class="b-mono">01</span><span>한쪽만 <em>반복해서</em> 아픈 러너</span></div>
+        <div class="b-pl"><span class="b-mono">02</span><span>쉬면 나았다가 <em>다시</em> 아픈 러너</span></div>
+        <div class="b-pl"><span class="b-mono">03</span><span>기록보다 <em>오래</em> 달리고 싶은 러너</span></div>
+      </div>
+    </div>
+    <div class="b-prob-foot b-rv">
+      <div><q>러너의 문제들은 점프에서 비롯되는 경우가 많습니다.</q><cite>점프분석 프로그램 중에서</cite></div>
+      <div><q>무조건 쉬는 것만이 답은 아닙니다.</q><cite>통증 치료 안내 중에서</cite></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Process (sticky) -->
+<section class="b-proc" id="b-proc">
+  <div class="b-proc-pin">
+    <div class="b-wrap b-proc-grid">
+      <div>
+        <div class="b-proc-head">
+          <span class="b-eyebrow b-ko">진료 과정</span>
+          <h2 class="b-h2" style="margin-top:16px">측정에서 회복까지,<br><em>한 흐름</em>으로 봅니다.</h2>
+          <p class="b-lead">숫자는 결과가 아니라 출발점입니다. 측정값을 진료의 언어로 옮겨, 내 몸에 맞는 회복을 설계합니다.</p>
+        </div>
+        <ol class="b-steps" id="b-steps">
+          <li class="b-step is-on" data-i="0"><span class="b-mono">01</span><b>상담·문진</b></li>
+          <li class="b-step" data-i="1"><span class="b-mono">02</span><b>러닝·점프 분석</b></li>
+          <li class="b-step" data-i="2"><span class="b-mono">03</span><b>원인 진단</b></li>
+          <li class="b-step" data-i="3"><span class="b-mono">04</span><b>한방 치료·NMES</b></li>
+          <li class="b-step" data-i="4"><span class="b-mono">05</span><b>깔창·운동 처방</b></li>
+          <li class="b-step" data-i="5"><span class="b-mono">06</span><b>반복 측정으로 변화 추적</b></li>
+        </ol>
+      </div>
+      <div class="b-dev" aria-live="polite">
+        <div class="b-dev-bar"><span>RUNNING LAB</span><span><b id="b-stepno">01</b> / 06</span></div>
+        <div class="b-screen">
+          <div class="b-slide is-on"><img src="assets/room-diag.jpg" alt="‘누구나 부상없이 달리기 위한 진단실’ 레터링이 있는 진단실" style="object-position:50% 45%"></div>
+          <div class="b-slide"><img src="assets/lab-treadmill.jpg" alt="트레드밀 러닝 분석" style="object-position:50% 40%"></div>
+          <div class="b-slide b-white"><img src="assets/report-jump.jpg" alt="점프분석 리포트 화면"><span class="b-cap">리포트 예시</span></div>
+          <div class="b-slide"><img src="assets/treat-leg.jpg" alt="원장이 누운 환자의 다리를 치료하는 모습" style="object-position:50% 50%"></div>
+          <div class="b-slide b-duo"><img src="assets/foot-mold.jpg" alt="발 본뜨기" style="object-position:50% 40%"><img src="assets/insole.jpg" alt="맞춤 깔창"></div>
+          <div class="b-slide"><img src="assets/report-tablet.jpg" alt="태블릿의 분석 그래프"><span class="b-cap">리포트 예시</span></div>
+        </div>
+        <div class="b-dev-txt">
+          <div class="b-dtx is-on"><h3><span class="b-mono">01</span>상담·문진</h3><p>첫 내원에는 충분한 상담과 검사 시간을 둡니다. 언제, 어디가, 어떻게 아픈지와 달리는 습관부터 듣습니다.</p></div>
+          <div class="b-dtx"><h3><span class="b-mono">02</span>러닝·점프 분석</h3><p>웨어러블 3D 보행 분석으로 착지 충격·좌우 비대칭·움직임 약점을 수치화하고, 점프 높이·접지 시간·반응 속도(RSI)를 측정합니다.</p></div>
+          <div class="b-dtx"><h3><span class="b-mono">03</span>원인 진단</h3><p>아픈 곳만 보지 않습니다. 측정 결과와 진찰을 함께 놓고 발 → 무릎 → 골반 → 자세로 이어지는 원인을 찾습니다.</p></div>
+          <div class="b-dtx"><h3><span class="b-mono">04</span>한방 치료·NMES</h3><p>침·약침·추나 등 한의학 기반 비수술·비약물 치료에, 쓰지 않아 ‘꺼진’ 근육을 다시 깨우는 신경근 전기자극(NMES)을 더합니다.</p></div>
+          <div class="b-dtx"><h3><span class="b-mono">05</span>깔창·운동 처방</h3><p>진료와 분석을 바탕으로 체형교정 깔창을 직접 제작하고, 맞춤 회복·재활 운동을 설계합니다.</p></div>
+          <div class="b-dtx"><h3><span class="b-mono">06</span>반복 측정으로 변화 추적</h3><p>같은 기준으로 다시 측정해 변화를 확인합니다. 회복을 감이 아니라 기록으로 따라갑니다.</p></div>
+        </div>
+      </div>
+      <!-- mobile stack -->
+      <div class="b-proc-cards">
+        <article class="b-pc"><figure><img src="assets/room-diag.jpg" alt="진단실" loading="lazy"></figure><div class="b-pc-b"><span class="b-mono">STEP 01</span><h3>상담·문진</h3><p>첫 내원에는 충분한 상담과 검사 시간을 둡니다. 언제, 어디가, 어떻게 아픈지와 달리는 습관부터 듣습니다.</p></div></article>
+        <article class="b-pc"><figure><img src="assets/lab-treadmill.jpg" alt="트레드밀 러닝 분석" loading="lazy"></figure><div class="b-pc-b"><span class="b-mono">STEP 02</span><h3>러닝·점프 분석</h3><p>웨어러블 3D 보행 분석으로 착지 충격·좌우 비대칭·움직임 약점을 수치화하고, 점프 높이·접지 시간·반응 속도(RSI)를 측정합니다.</p></div></article>
+        <article class="b-pc"><figure class="b-white"><img src="assets/report-jump.jpg" alt="점프분석 리포트" loading="lazy"><span class="b-cap">리포트 예시</span></figure><div class="b-pc-b"><span class="b-mono">STEP 03</span><h3>원인 진단</h3><p>측정 결과와 진찰을 함께 놓고 발 → 무릎 → 골반 → 자세로 이어지는 원인을 찾습니다.</p></div></article>
+        <article class="b-pc"><figure><img src="assets/treat-leg.jpg" alt="다리 치료" loading="lazy"></figure><div class="b-pc-b"><span class="b-mono">STEP 04</span><h3>한방 치료·NMES</h3><p>침·약침·추나 등 비수술·비약물 치료에, ‘꺼진’ 근육을 깨우는 신경근 전기자극(NMES)을 더합니다.</p></div></article>
+        <article class="b-pc"><figure class="b-duo"><img src="assets/foot-mold.jpg" alt="발 본뜨기" loading="lazy"><img src="assets/insole.jpg" alt="맞춤 깔창" loading="lazy"></figure><div class="b-pc-b"><span class="b-mono">STEP 05</span><h3>깔창·운동 처방</h3><p>체형교정 깔창을 직접 제작하고, 맞춤 회복·재활 운동을 설계합니다.</p></div></article>
+        <article class="b-pc"><figure><img src="assets/report-tablet.jpg" alt="분석 그래프" loading="lazy"><span class="b-cap">리포트 예시</span></figure><div class="b-pc-b"><span class="b-mono">STEP 06</span><h3>반복 측정으로 변화 추적</h3><p>같은 기준으로 다시 측정해 변화를 확인합니다.</p></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Programs -->
+<section class="b-sec" id="b-programs">
+  <div class="b-wrap">
+    <div class="b-prog-head b-rv">
+      <div>
+        <span class="b-eyebrow b-ko">러너스 프로그램</span>
+        <h2 class="b-h2" style="margin-top:16px">알고 싶은 것에 따라,<br><em>세 가지</em>로 측정합니다.</h2>
+      </div>
+      <p class="b-lead">달리는 자세, 튀어 오르는 힘, 버티는 근력. 같은 형식으로 비교해 보고 나에게 맞는 측정을 고르세요.</p>
+    </div>
+    <div class="b-cards">
+      <article class="b-card b-rv">
+        <div class="b-card-img"><img src="assets/lab-wide.jpg" alt="트레드밀 러닝 분석" loading="lazy" style="object-position:48% 50%"><span class="b-badge">3D 보행 분석</span></div>
+        <div class="b-card-b">
+          <span class="b-mono">PROGRAM 01</span>
+          <h3>러닝분석</h3>
+          <p>달리는 동작을 수치로 바꿔 움직임의 약점을 찾습니다.</p>
+          <dl class="b-kv"><dt>무엇을 측정하나</dt><dd class="b-chips"><span>착지 충격</span><span>좌우 비대칭</span><span>움직임 약점</span></dd></dl>
+          <dl class="b-kv"><dt>이런 러너에게</dt><dd><ul><li>달리는 자세에서 통증의 원인을 찾고 싶은 러너</li><li>회복 과정을 반복 측정으로 확인하고 싶은 러너</li></ul></dd></dl>
+          <div class="b-card-more"><a href="https://runkm.kr/31">러닝분석 자세히 <span class="b-arrow">→</span></a></div>
+        </div>
+      </article>
+      <article class="b-card is-feat b-rv" style="transition-delay:.08s">
+        <div class="b-card-img"><img src="assets/room-lab2.jpg" alt="러닝분석실" loading="lazy"><span class="b-badge b-badge-s">러너의 문제는 점프에서</span></div>
+        <div class="b-card-b">
+          <span class="b-mono">PROGRAM 02</span>
+          <h3>점프분석</h3>
+          <p>러너의 문제들은 점프에서 비롯되는 경우가 많습니다.</p>
+          <dl class="b-kv"><dt>무엇을 측정하나</dt><dd class="b-chips"><span>점프 높이</span><span>접지 시간</span><span>반응 속도(RSI)</span><span>좌우 비대칭</span></dd></dl>
+          <dl class="b-kv"><dt>이런 러너에게</dt><dd><ul><li>한쪽만 반복해서 아픈 러너</li><li>쉬면 나았다가 다시 아픈 러너</li><li>기록보다 오래 달리고 싶은 러너</li></ul></dd></dl>
+          <div class="b-card-more"><a href="https://runkm.kr/32">점프분석 자세히 <span class="b-arrow">→</span></a></div>
+        </div>
+      </article>
+      <article class="b-card b-rv" style="transition-delay:.16s">
+        <div class="b-card-img"><img src="assets/exam-knee.jpg" alt="원장이 환자의 무릎을 진찰하는 모습" loading="lazy" style="object-position:45% 50%"><span class="b-badge">좌우 근력 비교</span></div>
+        <div class="b-card-b">
+          <span class="b-mono">PROGRAM 03</span>
+          <h3>근력측정</h3>
+          <p>달리기를 버티는 근력을 좌우로 나눠 확인합니다.</p>
+          <dl class="b-kv"><dt>무엇을 측정하나</dt><dd class="b-chips"><span>대퇴사두근 등 주요 근력</span><span>좌우 차이</span></dd></dl>
+          <dl class="b-kv"><dt>이런 러너에게</dt><dd><ul><li>한쪽 다리에 힘이 덜 들어가는 느낌이 드는 러너</li><li>부상 후 다시 달리기를 준비하는 러너</li></ul></dd></dl>
+          <div class="b-card-more"><a href="https://runkm.kr/49">근력측정 자세히 <span class="b-arrow">→</span></a></div>
+        </div>
+      </article>
+    </div>
+    <div class="b-insight b-rv">
+      <div><span class="b-mono">MEASURE</span><span><b>측정</b> 움직임을 숫자로</span></div>
+      <div><span class="b-mono">READ</span><span><b>해석</b> 숫자를 원인으로</span></div>
+      <div><span class="b-mono">PLAN</span><span><b>설계</b> 원인을 회복 계획으로</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Recovery tools -->
+<section class="b-sec b-tools">
+  <div class="b-wrap">
+    <div class="b-rv" style="margin-bottom:clamp(36px,4vw,56px)">
+      <span class="b-eyebrow b-ko">회복 도구</span>
+      <h2 class="b-h2" style="margin-top:16px">유명한 치료가 아닌,<br><em>러너에게 필요한</em> 치료.</h2>
+    </div>
+    <article class="b-tool b-rv">
+      <div class="b-tool-img"><img src="assets/foot-foam.jpg" alt="발 본뜨기 폼" loading="lazy" style="object-position:50% 50%"><div class="b-tool-inset"><img src="assets/insole.jpg" alt="맞춤 깔창" loading="lazy"></div></div>
+      <div class="b-tool-b">
+        <span class="b-eyebrow b-ko">체형교정 깔창 제작</span>
+        <h3>내 발과 내 달리기에<br><em>맞춘 깔창.</em></h3>
+        <p>진료, 분석, 제작을 한 곳에서. 발을 본뜨고 러닝 분석 결과를 반영해 직접 만듭니다.</p>
+        <div class="b-spec"><div><b>아치 서포트</b>발 아치 지지</div><div><b>충격 분산</b>착지 충격 분산</div><div><b>좌우 밸런스</b>양쪽 균형</div></div>
+        <a class="b-tool-link" href="https://runkm.kr/33">깔창 제작 자세히 <span class="b-arrow">→</span></a>
+      </div>
+    </article>
+    <article class="b-tool b-rev b-rv">
+      <div class="b-tool-img"><img src="assets/nmes-treadmill.jpg" alt="트레드밀 옆에서 NMES 패드를 부착하고 조정하는 모습" loading="lazy" style="object-position:50% 45%"><div class="b-tool-inset"><img src="assets/nmes-device.jpg" alt="전기자극 장비" loading="lazy" style="object-position:50% 60%"></div></div>
+      <div class="b-tool-b">
+        <span class="b-eyebrow b-ko">러너 특수 치료기구 NMES</span>
+        <h3>쓰지 않아 꺼져버린 근육을,<br><em>다시 ‘러닝 가능한 상태’로.</em></h3>
+        <p>신경근 전기자극(NMES)으로 잠든 근육을 다시 깨웁니다. 무선 4채널로 달리는 데 필요한 근육을 함께 자극합니다.</p>
+        <div class="b-spec"><div><b>무선 4채널</b>동시 자극</div><div><b>대퇴사두근·햄스트링</b>허벅지 앞뒤</div><div><b>둔근·종아리</b>엉덩이와 종아리</div></div>
+        <a class="b-tool-link" href="https://runkm.kr/40">NMES 자세히 <span class="b-arrow">→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 6. Pain list -->
+<section class="b-sec" id="b-pain">
+  <div class="b-wrap">
+    <div class="b-pain-head b-rv">
+      <div>
+        <span class="b-eyebrow b-ko">통증 치료</span>
+        <h2 class="b-h2" style="margin-top:16px">무조건 쉬는 것만이<br><em>답은 아닙니다.</em></h2>
+      </div>
+      <p class="b-lead">달리는 몸을 이해하는 진료로 통증의 원인을 찾습니다. 한의학 기반 비수술·비약물 치료를 중심으로 다시 달릴 수 있게 돕습니다.</p>
+    </div>
+    <div class="b-rows">
+      <a class="b-row" href="https://runkm.kr/35"><span class="b-mono">01</span><h3>족저근막염</h3><p>아침 첫 발을 디딜 때 찌릿한 발바닥</p><span class="b-row-r"><span class="b-thumb"><img src="assets/foot-foam.jpg" alt="" loading="lazy"></span><span class="b-circ">→</span></span></a>
+      <a class="b-row" href="https://runkm.kr/36"><span class="b-mono">02</span><h3>장경인대 통증</h3><p>달릴수록 심해지는 무릎 바깥쪽 통증</p><span class="b-row-r"><span class="b-thumb"><img src="assets/treat-leg2.jpg" alt="" loading="lazy"></span><span class="b-circ">→</span></span></a>
+      <a class="b-row" href="https://runkm.kr/37"><span class="b-mono">03</span><h3>발목염좌</h3><p>자주 접질리고 오래가는 발목 통증</p><span class="b-row-r"><span class="b-thumb"><img src="assets/treat-leg.jpg" alt="" loading="lazy"></span><span class="b-circ">→</span></span></a>
+      <a class="b-row" href="https://runkm.kr/34"><span class="b-mono">04</span><h3>무릎통증 <small>러너스니</small></h3><p>달릴 때·달린 뒤 무릎 앞쪽, 계단을 내려갈 때 통증</p><span class="b-row-r"><span class="b-thumb"><img src="assets/exam-knee.jpg" alt="" loading="lazy"></span><span class="b-circ">→</span></span></a>
+      <a class="b-row" href="https://runkm.kr/38"><span class="b-mono">05</span><h3>거위발건염</h3><p>무릎 안쪽 아래가 아픈 통증</p><span class="b-row-r"><span class="b-thumb"><img src="assets/room-treat.jpg" alt="" loading="lazy"></span><span class="b-circ">→</span></span></a>
+      <a class="b-row" href="https://runkm.kr/50"><span class="b-mono">06</span><h3>목통증</h3><p>목과 어깨가 굳고 당기는 통증</p><span class="b-row-r"><span class="b-thumb"><img src="assets/room-treat2.jpg" alt="" loading="lazy"></span><span class="b-circ">→</span></span></a>
+      <a class="b-row" href="https://runkm.kr/42"><span class="b-mono">07</span><h3>허리통증 <small>비수술</small></h3><p>수술 없이, 한의학 기반 비수술 치료</p><span class="b-row-r"><span class="b-thumb"><img src="assets/room-diag.jpg" alt="" loading="lazy"></span><span class="b-circ">→</span></span></a>
+    </div>
+    <div class="b-etc"><span>기타 진료</span><a href="https://runkm.kr/41">다이어트</a><a href="https://runkm.kr/43">상담 프로그램(가족 세우기)</a><a href="https://runkm.kr/48">교통사고</a></div>
+  </div>
+</section>
+
+<!-- 7. Team -->
+<section class="b-sec b-team" id="b-team">
+  <div class="b-wrap">
+    <div class="b-jo">
+      <figure class="b-race b-rv">
+        <img src="assets/race-director.jpg" alt="해외 울트라 트레일 대회 피니시 지점의 조상호 원장" loading="lazy">
+        <div class="b-race-top"><span>ULTRA RUNNER</span><span style="font-family:'Pretendard Variable',Pretendard,sans-serif;letter-spacing:.02em;font-size:13px;font-weight:600">조상호 원장</span></div>
+        <figcaption class="b-race-stat">
+          <div class="b-big">100<small>MILE</small></div>
+          <p>프랑스<span>·</span>일본<span>·</span>중국<span>·</span>태국 완주</p>
+          <div class="b-chips"><span>국내 100km·100마일 대회 다수 완주</span><span>국내 러닝대회 레이스메딕 다수</span></div>
+        </figcaption>
+      </figure>
+      <div class="b-jo-b b-rv">
+        <span class="b-eyebrow b-ko">의료진</span>
+        <h2>울트라 러너<br><em>한의사.</em></h2>
+        <div class="b-jo-name">조상호 원장 <span>대표원장 · ‘검프 원장’</span></div>
+        <blockquote>“아픈 러너를 이해하고, 러닝 라이프 전체를 설계합니다.”</blockquote>
+        <ul class="b-cv">
+          <li>보스턴 SPORTSMAP Running Injury Course 수료</li>
+          <li>달리기 운동 전문가 자격과정 수료</li>
+          <li>스포츠한의학회 정회원</li>
+          <li>부산대 한의학전문대학원 한의학과 석사</li>
+          <li>홍혜걸 ‘비온뒤’ 러닝 분야 고정 패널</li>
+          <li>‘달려야 산다’ 팀닥터 출연</li>
+        </ul>
+      </div>
+    </div>
+    <div class="b-kang b-rv">
+      <div class="b-kang-ph"><img src="assets/dr-kang.jpg" alt="강보경 원장" loading="lazy"></div>
+      <div>
+        <span class="b-eyebrow b-ko">함께 진료합니다</span>
+        <h3>민화를 그리는 한의사,<br>예술 감성과 섬세한 진료를 지향합니다.</h3>
+        <div class="b-jo-name">강보경 원장 <span>‘미리암 원장’</span></div>
+      </div>
+      <ul class="b-cv">
+        <li>부산대 한의학전문대학원 석사</li>
+        <li>이화여대 과학교육과(생물교육)</li>
+        <li>미국 자생한방병원 플러튼점 연수</li>
+        <li>The American Journal of Chinese Medicine(SCI) 제1저자</li>
+      </ul>
+    </div>
+    <div class="b-team-more"><a href="https://runkm.kr/20">의료진 자세히 보기 <span class="b-arrow">→</span></a></div>
+  </div>
+</section>
+
+<!-- 8. Slogan band -->
+<section class="b-slogan">
+  <div class="b-wrap b-slogan-grid">
+    <div class="b-rv">
+      <span class="b-eyebrow b-ko">원내 벽면의 약속</span>
+      <h2 style="margin-top:18px">함께 달리고,<br><em>진심으로 치유합니다.</em></h2>
+      <p class="b-lead">데이터는 도구일 뿐, 진료의 중심은 사람입니다. 직접 달리는 의료진이 러너의 시간과 목표를 함께 고민합니다.</p>
+    </div>
+    <div class="b-slogan-ph b-rv">
+      <figure><img src="assets/entrance-slogan.jpg" alt="입구 옆 ‘함께 달리고, 진심으로 치유합니다.’ 레터링" loading="lazy" style="object-position:50% 50%"><figcaption>입구</figcaption></figure>
+      <figure><img src="assets/room-lab.jpg" alt="러닝분석실 전경" loading="lazy" style="object-position:40% 50%"><figcaption>러닝분석실</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Journal -->
+<section class="b-sec" style="padding-top:0">
+  <div class="b-wrap">
+    <div class="b-jr-head b-rv">
+      <div><span class="b-eyebrow b-ko">원장의 러닝 기록</span><h2 class="b-h2" style="margin-top:14px;font-size:clamp(26px,2.6vw,38px)">달리는 한의사가 직접 쓰는 이야기</h2></div>
+      <a href="https://blog.naver.com/jokoasd" target="_blank" rel="noopener" style="color:var(--b-sage);font-weight:600">블로그 전체 보기 <span class="b-arrow">→</span></a>
+    </div>
+    <div class="b-jr b-rv">
+      <a href="https://blog.naver.com/jokoasd/224509908866" target="_blank" rel="noopener"><figure><img src="assets/blog1.jpg" alt="" loading="lazy"></figure><span class="b-mono">2026.12.09</span><h3>당신은 어느세대 러너인가요?</h3></a>
+      <a href="https://blog.naver.com/jokoasd/224428337197" target="_blank" rel="noopener"><figure><img src="assets/blog3.jpg" alt="" loading="lazy"></figure><span class="b-mono">2026.10.01</span><h3>한의사 &amp; 울트라러너, 태어나 처음으로 고산을 가다</h3></a>
+      <a href="https://blog.naver.com/jokoasd/224427270557" target="_blank" rel="noopener"><figure><img src="assets/blog4.jpg" alt="" loading="lazy" style="object-position:50% 35%"></figure><span class="b-mono">2026.09.30</span><h3>산을 보고, 태어나 처음으로 운 날 [공가산 100k 완주기]</h3></a>
+      <a href="https://blog.naver.com/jokoasd/224397239757" target="_blank" rel="noopener"><figure><img src="assets/blog6.jpg" alt="" loading="lazy" style="object-position:50% 40%"></figure><span class="b-mono">2026.09.01</span><h3>대관령 go 트레일 후기 ‘성공과 실패의 차이’</h3></a>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Reserve -->
+<section class="b-rsv" id="b-reserve">
+  <div class="b-wrap">
+    <div class="b-rsv-box b-rv">
+      <span class="b-eyebrow b-ko">예약 · 진료 안내</span>
+      <h2 style="margin-top:18px">다시 달리는 몸,<br><em>측정</em>부터 시작하세요.</h2>
+      <div class="b-rsv-grid">
+        <div>
+          <table class="b-hours">
+            <tr><th>월–금</th><td>10:00 – 20:00 <span>야간진료</span></td></tr>
+            <tr><th>토요일</th><td>10:00 – 15:00 <span>점심시간 없이 진료</span></td></tr>
+            <tr class="b-off"><th>일요일</th><td>휴진</td></tr>
+          </table>
+          <p class="b-note">모든 진료는 예약 우선으로 진행됩니다. 첫 내원 시 충분한 상담·검사 시간이 필요합니다.</p>
+        </div>
+        <div>
+          <div class="b-rsv-acts">
+            <a class="b-btn b-btn-sage" href="https://map.naver.com/p/entry/place/1886839575" target="_blank" rel="noopener">네이버 예약 <span class="b-arrow">→</span></a>
+            <a class="b-btn b-btn-line" href="tel:024191020">전화 예약 <span class="b-mono">02-419-1020</span></a>
+            <a class="b-btn b-btn-line" href="#">카카오톡 상담 <span class="b-arrow">→</span></a>
+          </div>
+          <div class="b-loc"><b>서울 송파구 올림픽로34길 3-36, 2층 201호</b><br>몽촌토성역 3번 출구 15m · 올림픽공원 바로 옆<br><a href="https://runkm.kr/23">오시는 길 자세히 →</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="b-ft">
+  <div class="b-wrap">
+    <div class="b-ft-grid">
+      <img src="assets/logo-white.png" alt="달리기한의원" loading="lazy">
+      <dl>
+        <div><dt>상호</dt><dd>달리기한의원</dd></div>
+        <div><dt>대표자</dt><dd>조상호</dd></div>
+        <div><dt>사업자번호</dt><dd>599-42-01402</dd></div>
+        <div><dt>전화</dt><dd><a href="tel:024191020">02-419-1020</a></dd></div>
+        <div><dt>주소</dt><dd>서울특별시 송파구 올림픽로34길 3-36, 2층 201호 (방이동 41-2)</dd></div>
+        <div><dt>이메일</dt><dd><a href="mailto:jokoasd@naver.com">jokoasd@naver.com</a></dd></div>
+      </dl>
+      <div class="b-ft-links">
+        <a href="https://blog.naver.com/jokoasd" target="_blank" rel="noopener">네이버 블로그</a>
+        <a href="https://map.naver.com/p/entry/place/1886839575" target="_blank" rel="noopener">네이버 예약</a>
+        <a href="https://runkm.kr/21">예약·진료안내</a>
+        <a href="https://runkm.kr/22">시설안내</a>
+      </div>
+    </div>
+    <div class="b-ft-copy">© 달리기한의원. All rights reserved.</div>
+  </div>
+</footer>
+
+<nav class="b-mbar" aria-label="빠른 예약">
+  <a href="tel:024191020">전화</a>
+  <a href="https://map.naver.com/p/entry/place/1886839575" target="_blank" rel="noopener">분석 예약하기</a>
+</nav>
+
+<script>
+(function(){
+  var hd=document.getElementById('b-hd');
+  var burger=document.getElementById('b-burger');
+  burger.addEventListener('click',function(){document.body.classList.toggle('b-menu-open')});
+  document.querySelectorAll('#b-drawer a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('b-menu-open')})});
+
+  // reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-bvis');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.b-rv').forEach(function(el){io.observe(el)});
+
+  var lines=[].slice.call(document.querySelectorAll('.b-pl'));
+  var proc=document.getElementById('b-proc');
+  var steps=[].slice.call(document.querySelectorAll('.b-step'));
+  var slides=[].slice.call(document.querySelectorAll('.b-slide'));
+  var dtx=[].slice.call(document.querySelectorAll('.b-dtx'));
+  var stepsEl=document.getElementById('b-steps');
+  var no=document.getElementById('b-stepno');
+  var cur=-1;
+  function setStep(i){
+    if(i===cur)return;cur=i;
+    steps.forEach(function(s,k){s.classList.toggle('is-on',k===i);s.classList.toggle('is-done',k<i)});
+    slides.forEach(function(s,k){s.classList.toggle('is-on',k===i)});
+    dtx.forEach(function(s,k){s.classList.toggle('is-on',k===i)});
+    no.textContent=('0'+(i+1)).slice(-2);
+  }
+  function isPinned(){return getComputedStyle(proc.querySelector('.b-proc-pin')).position==='sticky'}
+  function onScroll(){
+    var y=window.scrollY,vh=window.innerHeight;
+    hd.classList.toggle('is-scrolled',y>40);
+    lines.forEach(function(l){
+      var r=l.getBoundingClientRect();
+      var t=Math.max(0,Math.min(1,(vh*0.78-r.top)/(vh*0.22)));
+      l.style.opacity=(0.14+0.86*t).toFixed(3);
+    });
+    if(isPinned()){
+      var r=proc.getBoundingClientRect();
+      var total=proc.offsetHeight-vh;
+      var p=Math.max(0,Math.min(1,-r.top/total));
+      stepsEl.style.setProperty('--b-p',p.toFixed(4));
+      setStep(Math.min(5,Math.floor(p*6)));
+    }
+  }
+  steps.forEach(function(s,k){s.addEventListener('click',function(){
+    var total=proc.offsetHeight-window.innerHeight;
+    window.scrollTo({top:proc.offsetTop+total*(k+.5)/6,behavior:'smooth'});
+  })});
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+})();
+</script>
+<script src="assets/switcher.js"></script>
+</body>
+</html>

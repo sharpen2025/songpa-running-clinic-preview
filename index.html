@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>달리기한의원 | 메인페이지 리뉴얼 시안</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--navy:#1D3454;--sage:#8CC084;--sage-d:#3F7A4A;--bg:#F5F4F0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--navy);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.ix-wrap{max-width:1240px;margin:0 auto;padding-left:32px;padding-right:32px}
+.ix-head{padding-top:56px;padding-bottom:40px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.ix-logo{height:52px;width:auto;display:block;margin-bottom:28px}
+.ix-kicker{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--sage-d);background:#E6F0E2;border-radius:999px;padding:6px 12px;margin-bottom:14px}
+h1{font-size:clamp(28px,4vw,44px);font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.ix-sub{margin-top:12px;font-size:16px;color:#4A5B73;line-height:1.6}
+.ix-cur{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;border:1px solid #C9D0DA;border-radius:999px;padding:11px 18px;background:#fff;transition:.2s}
+.ix-cur:hover{border-color:var(--navy)}
+.ix-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-bottom:72px}
+.ix-card{background:#fff;border:1px solid #E3E1DA;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.ix-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(29,52,84,.12)}
+.ix-thumb{aspect-ratio:16/10;background:#E9E7E1;overflow:hidden}
+.ix-thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.ix-body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ix-badge{align-self:flex-start;font-size:12px;font-weight:700;color:#fff;background:var(--navy);border-radius:999px;padding:5px 11px}
+.ix-body h2{font-size:21px;font-weight:700;letter-spacing:-.01em}
+.ix-body p{font-size:14.5px;line-height:1.65;color:#4A5B73}
+.ix-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.ix-tags span{font-size:12px;color:var(--navy);background:#EEF1F5;border-radius:6px;padding:4px 8px}
+.ix-go{margin-top:10px;font-size:14px;font-weight:700;color:var(--sage-d)}
+.ix-foot{border-top:1px solid #E3E1DA;padding-top:24px;padding-bottom:40px;font-size:13px;color:#7A8698;line-height:1.7}
+@media (max-width:960px){.ix-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.ix-wrap{padding-left:20px;padding-right:20px}.ix-grid{grid-template-columns:1fr}.ix-head{padding-top:36px}}
+</style>
+</head>
+<body>
+<div class="ix-wrap">
+  <header class="ix-head">
+    <div>
+      <img class="ix-logo" src="assets/logo-horizontal-t.png" alt="달리기한의원">
+      <span class="ix-kicker">메인페이지 리뉴얼 시안</span>
+      <h1>세 가지 방향으로 만든<br>새 메인페이지입니다</h1>
+      <p class="ix-sub">카드를 누르면 실제 화면처럼 스크롤하며 볼 수 있습니다. PC와 모바일 모두 확인하실 수 있습니다.</p>
+    </div>
+    <a class="ix-cur" href="https://runkm.kr/" target="_blank" rel="noopener">현재 홈페이지 새 창으로 보기 ↗</a>
+  </header>
+  <main class="ix-grid">
+    <a class="ix-card" href="a.html">
+      <div class="ix-thumb"><img src="assets/thumb-a.jpg?v=1" alt="A안 미리보기"></div>
+      <div class="ix-body">
+        <span class="ix-badge">A안</span>
+        <h2>부위로 찾는 러닝 클리닉</h2>
+        <p>처음 오신 분이 "내 통증을 여기서 보나요?"를 바로 확인하도록, 러너 인체 그림에서 아픈 부위를 누르면 증상과 진료 방법이 열립니다. 첫 화면에서 부위·프로그램·원장을 골라 바로 예약합니다.</p>
+        <div class="ix-tags"><span>밝은 톤</span><span>부위별 안내</span><span>빠른 예약</span></div>
+        <span class="ix-go">시안 보기 →</span>
+      </div>
+    </a>
+    <a class="ix-card" href="b.html">
+      <div class="ix-thumb"><img src="assets/thumb-b.jpg?v=1" alt="B안 미리보기"></div>
+      <div class="ix-body">
+        <span class="ix-badge">B안</span>
+        <h2>러닝 랩</h2>
+        <p>"감이 아니라 데이터로 진료한다"는 차별점을 가장 강하게 보여주는 어두운 톤의 안입니다. 상담부터 분석, 치료, 재측정까지의 과정을 스크롤에 따라 한 단계씩 보여줍니다.</p>
+        <div class="ix-tags"><span>다크 톤</span><span>분석 장비 강조</span><span>진료 과정</span></div>
+        <span class="ix-go">시안 보기 →</span>
+      </div>
+    </a>
+    <a class="ix-card" href="c.html">
+      <div class="ix-thumb"><img src="assets/thumb-c.jpg?v=1" alt="C안 미리보기"></div>
+      <div class="ix-body">
+        <span class="ix-badge">C안</span>
+        <h2>달리는 한의사의 기록</h2>
+        <p>울트라 러너인 원장님의 이야기를 잡지처럼 풀어낸 안입니다. 레이스 이력, 증상별 이야기, 원장님 블로그의 실제 글이 이어지며 "이 사람에게 진료받고 싶다"는 신뢰를 만듭니다.</p>
+        <div class="ix-tags"><span>종이 톤</span><span>세리프 타이포</span><span>원장 스토리</span></div>
+        <span class="ix-go">시안 보기 →</span>
+      </div>
+    </a>
+  </main>
+  <footer class="ix-foot">제안용 시안입니다. 실제 달리기한의원 홈페이지가 아니며, 헤드라인 등 일부 문구는 제안 문구입니다. 사진과 병원 정보는 현재 홈페이지와 원장님 블로그에서 가져왔습니다.</footer>
+</div>
+</body>
+</html>
