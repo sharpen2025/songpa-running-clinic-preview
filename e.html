@@ -192,6 +192,21 @@ body:not(.b-menu-open) .b-hd.is-light .b-burger span{background:#1D3454}
   .b-strip > * + *{padding-left:12px}
   .b-strip b{font-size:14px}
 }
+
+/* --- E: 모바일 히어로 정리 (타이틀 외 어둡게) --- */
+@media (max-width:760px){
+  .b-hero-bg img{filter:brightness(.2) saturate(.25) contrast(1.05)}
+  .b-hero-bg::after{background:
+    linear-gradient(180deg,rgba(8,14,26,.82) 0%,rgba(8,14,26,.55) 30%,rgba(8,14,26,.72) 60%,#080E1A 100%)}
+  .b-hud{opacity:.12}
+  .b-tag{backdrop-filter:none;-webkit-backdrop-filter:none;background:transparent;animation:none}
+  .b-hud-grid,.b-scan{display:none}
+  .b-hero::after{opacity:.03}
+  .b-hero-k{opacity:.45}
+  .b-hero-row p{color:rgba(238,242,247,.45)}
+  .b-strip{opacity:.5}
+  .b-hero h1 .b-gl{text-shadow:0 0 24px rgba(140,192,132,.35)}
+}
 @media (prefers-reduced-motion:reduce){
   .b-hero *,.b-hero *::before,.b-hero *::after,.b-hd,.b-hd *{animation:none!important;transition:none!important}
   .b-hero h1 .b-wipe{opacity:1;transform:none}
